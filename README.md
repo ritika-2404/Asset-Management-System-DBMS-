@@ -1,6 +1,6 @@
 # Asset Management System
 
-**Author:** Vandana Tanwar  
+**Author:** Ritika
 **Project Type:** DBMS / Oracle SQL  
 
 ## Description
